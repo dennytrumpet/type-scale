@@ -15,7 +15,7 @@ export interface PopoverProps extends Omit<AriaPopoverProps, "children"> {
 }
 
 const styles = tv({
-  base: "pointer-events-auto rounded-xl border border-zinc-950/10 bg-zinc-50 bg-clip-padding text-slate-700 shadow-2xl backdrop-blur dark:border-zinc-100/10 dark:bg-zinc-900 dark:text-zinc-300 dark:backdrop-saturate-200",
+  base: "pointer-events-auto rounded-xl border border-zinc-950/10 bg-zinc-50 bg-clip-padding text-slate-700 shadow-2xl backdrop-blur-sm dark:border-zinc-100/10 dark:bg-zinc-900 dark:text-zinc-300 dark:backdrop-saturate-200",
   variants: {
     isEntering: {
       true: "animate-in fade-in placement-bottom:slide-in-from-top-1 placement-top:slide-in-from-bottom-1 placement-left:slide-in-from-right-1 placement-right:slide-in-from-left-1 duration-200 ease-out"

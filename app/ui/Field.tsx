@@ -97,7 +97,7 @@ export function Input(props: InputProps) {
       {...props}
       className={composeTailwindRenderProps(
         props.className,
-        "min-w-0 flex-1 bg-zinc-100 px-2 py-1.5 text-base text-zinc-800 outline outline-0 disabled:text-zinc-200 dark:bg-zinc-950 dark:text-zinc-200 dark:disabled:text-zinc-600"
+        "min-w-0 flex-1 bg-zinc-100 px-2 py-1.5 text-base text-zinc-800 outline-solid outline-0 disabled:text-zinc-200 dark:bg-zinc-950 dark:text-zinc-200 dark:disabled:text-zinc-600"
       )}
     />
   );
@@ -109,7 +109,7 @@ export function TextArea(props: TextAreaProps) {
       {...props}
       className={composeTailwindRenderProps(
         props.className,
-        "min-w-0 flex-1 resize-none bg-zinc-100 px-2 py-1.5 text-base text-zinc-800 outline outline-0 disabled:text-zinc-200 dark:bg-zinc-950 dark:text-zinc-200 dark:disabled:text-zinc-600"
+        "min-w-0 flex-1 resize-none bg-zinc-100 px-2 py-1.5 text-base text-zinc-800 outline-solid outline-0 disabled:text-zinc-200 dark:bg-zinc-950 dark:text-zinc-200 dark:disabled:text-zinc-600"
       )}
       style={
         {

@@ -42,7 +42,7 @@ export function DateField<T extends DateValue>({
 }
 
 const segmentStyles = tv({
-  base: "type-literal:px-0 inline rounded p-0.5 text-zinc-800 caret-transparent outline outline-0 dark:text-zinc-200",
+  base: "type-literal:px-0 inline rounded-sm p-0.5 text-zinc-800 caret-transparent outline-solid outline-0 dark:text-zinc-200",
   variants: {
     isPlaceholder: {
       true: "italic text-zinc-600 dark:text-zinc-400"

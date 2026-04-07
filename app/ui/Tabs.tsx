@@ -98,7 +98,7 @@ export function TabList<T extends object>(props: TabListProps<T>) {
           <motion.div
             initial={false}
             animate={TabListIndicator}
-            className="pointer-events-none absolute inset-0 z-10 rounded-md bg-white shadow dark:border-zinc-50/10 dark:bg-zinc-950"
+            className="pointer-events-none absolute inset-0 z-10 rounded-md bg-white shadow-sm dark:border-zinc-50/10 dark:bg-zinc-950"
           />
         )}
       </AnimatePresence>

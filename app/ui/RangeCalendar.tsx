@@ -25,7 +25,7 @@ const cell = tv({
       none: "group-pressed:bg-zinc-200 dark:group-pressed:bg-zinc-600 group-hover:bg-zinc-100 dark:group-hover:bg-zinc-700",
       middle: [
         "group-hover:bg-zinc-200 dark:group-hover:bg-zinc-900",
-        "group-invalid:group-hover:bg-red-200 dark:group-invalid:group-hover:bg-red-900",
+        "group-hover:group-invalid:bg-red-200 dark:group-hover:group-invalid:bg-red-900",
         "group-pressed:bg-zinc-300 dark:group-pressed:bg-zinc-800",
         "group-invalid:group-pressed:bg-red-300 dark:group-invalid:group-pressed:bg-red-800"
       ],
@@ -50,7 +50,7 @@ export function RangeCalendar<T extends DateValue>({
           {date => (
             <CalendarCell
               date={date}
-              className="outside-month:text-zinc-300 selected:bg-zinc-100 dark:selected:bg-zinc-700/30 invalid:selected:bg-red-100 dark:invalid:selected:bg-red-700/30 selection-start:rounded-s-full selection-end:rounded-e-full group h-9 w-9 cursor-default text-sm outline outline-0 [td:first-child_&]:rounded-s-full [td:last-child_&]:rounded-e-full"
+              className="outside-month:text-zinc-300 selected:bg-zinc-100 dark:selected:bg-zinc-700/30 invalid:selected:bg-red-100 dark:invalid:selected:bg-red-700/30 selection-start:rounded-s-full selection-end:rounded-e-full group h-9 w-9 cursor-default text-sm outline-solid outline-0 [td:first-child_&]:rounded-s-full [td:last-child_&]:rounded-e-full"
             >
               {({
                 formattedDate,

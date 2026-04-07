@@ -26,9 +26,9 @@ export const button = tv({
       primary:
         "border-zinc-950/10 bg-zinc-100 text-zinc-950 hover:bg-zinc-200 dark:border-zinc-100/10 dark:bg-zinc-950 dark:text-zinc-100 dark:hover:bg-zinc-900",
       secondary:
-        "border-zinc-950/10 bg-zinc-200 text-zinc-950 hover:bg-zinc-300 dark:border-zinc-100/10 dark:bg-zinc-800 dark:text-zinc-100 hover:dark:bg-zinc-900",
+        "border-zinc-950/10 bg-zinc-200 text-zinc-950 hover:bg-zinc-300 dark:border-zinc-100/10 dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-900",
       accent:
-        "border-zinc-950/10 bg-zinc-400 text-zinc-950 hover:bg-zinc-500 dark:border-zinc-100/10 dark:bg-zinc-600 dark:text-zinc-100 hover:dark:bg-zinc-700",
+        "border-zinc-950/10 bg-zinc-400 text-zinc-950 hover:bg-zinc-500 dark:border-zinc-100/10 dark:bg-zinc-600 dark:text-zinc-100 dark:hover:bg-zinc-700",
       danger: "",
       destructive: "",
       icon: "p-2"

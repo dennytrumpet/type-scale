@@ -39,7 +39,7 @@ const columnStyles = tv({
 
 const resizerStyles = tv({
   extend: focusRing,
-  base: "box-content h-5 w-px translate-x-[8px] cursor-col-resize rounded bg-zinc-400 bg-clip-content px-[8px] py-1 -outline-offset-2 resizing:w-[2px] resizing:bg-zinc-600 resizing:pl-[7px] dark:bg-zinc-500"
+  base: "box-content h-5 w-px translate-x-[8px] cursor-col-resize rounded-sm bg-zinc-400 bg-clip-content px-[8px] py-1 -outline-offset-2 resizing:w-[2px] resizing:bg-zinc-600 resizing:pl-[7px] dark:bg-zinc-500"
 });
 
 export function Column(props: ColumnProps) {
@@ -48,7 +48,7 @@ export function Column(props: ColumnProps) {
       {...props}
       className={composeTailwindRenderProps(
         props.className,
-        "cursor-default text-start text-sm font-semibold text-zinc-700 dark:text-zinc-300 [&:focus-within]:z-20 [&:hover]:z-20"
+        "cursor-default text-start text-sm font-semibold text-zinc-700 dark:text-zinc-300 focus-within:z-20 [&:hover]:z-20"
       )}
     >
       {composeRenderProps(
@@ -141,7 +141,7 @@ export function Row<T extends object>({
 
 const cellStyles = tv({
   extend: focusRing,
-  base: "truncate border-b p-2 -outline-offset-2 [--selected-border:theme(colors.blue.200)] group-last/row:border-b-0 group-selected/row:border-[--selected-border] dark:border-b-zinc-700 dark:[--selected-border:theme(colors.blue.900)] [:has(+[data-selected])_&]:border-[--selected-border]"
+  base: "truncate border-b p-2 -outline-offset-2 [--selected-border:var(--color-blue-200)] group-last/row:border-b-0 group-selected/row:border-[--selected-border] dark:border-b-zinc-700 dark:[--selected-border:var(--color-blue-900)] in-[:has(+[data-selected])]:border-(--selected-border)"
 });
 
 export function Cell(props: CellProps) {

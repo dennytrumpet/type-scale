@@ -49,18 +49,18 @@ const checkboxStyles = tv({
 
 const boxStyles = tv({
   extend: focusRing,
-  base: "flex h-5 w-5 flex-shrink-0 items-center justify-center rounded border-2 transition",
+  base: "flex h-5 w-5 shrink-0 items-center justify-center rounded-sm border-2 transition",
   variants: {
     isSelected: {
       false:
-        "dark:[--color:colors.zinc-400)] group-pressed:[--color:theme(colors.gray.500)] dark:group-pressed:[--color:theme(colors.zinc.300)] border-[--color] bg-zinc-100 [--color:theme(colors.gray.400)] dark:bg-zinc-950",
-      true: "group-pressed:[--color:theme(colors.gray.800)] dark:group-pressed:[--color:theme(colors.slate.200)] border-[--color] bg-[--color] [--color:theme(colors.gray.700)] dark:[--color:theme(colors.slate.300)]"
+        "dark:[--color:colors.zinc-400)] group-pressed:[--color:theme(colors.gray.500)] dark:group-pressed:[--color:theme(colors.zinc.300)] border-(--color) bg-zinc-100 [--color:var(--color-gray-400)] dark:bg-zinc-950",
+      true: "group-pressed:[--color:theme(colors.gray.800)] dark:group-pressed:[--color:theme(colors.slate.200)] border-(--color) bg-(--color) [--color:var(--color-gray-700)] dark:[--color:var(--color-slate-300)]"
     },
     isInvalid: {
-      true: "group-pressed:[--color:theme(colors.red.800)] dark:group-pressed:[--color:theme(colors.red.700)] [--color:theme(colors.red.700)] dark:[--color:theme(colors.red.600)]"
+      true: "group-pressed:[--color:theme(colors.red.800)] dark:group-pressed:[--color:theme(colors.red.700)] [--color:var(--color-red-700)] dark:[--color:var(--color-red-600)]"
     },
     isDisabled: {
-      true: "[--color:theme(colors.gray.200)] dark:[--color:theme(colors.zinc.700)]"
+      true: "[--color:var(--color-gray-200)] dark:[--color:var(--color-zinc-700)]"
     }
   }
 });

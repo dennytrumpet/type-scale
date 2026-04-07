@@ -4,7 +4,7 @@ import { WrapperProps } from "@/app/ui/utils";
 
 const Container = ({ children, className }: WrapperProps) => {
   const containerClasses = tv({
-    base: "container relative mx-auto flex flex-col"
+    base: "relative mx-auto flex max-w-7xl flex-col"
   });
   return <div className={containerClasses({ className })}>{children}</div>;
 };

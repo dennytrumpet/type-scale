@@ -10,7 +10,7 @@ export interface WrapperProps {
 }
 
 export const focusRing = tv({
-  base: 'outline outline-zinc-600 dark:outline-zinc-400 outline-offset-2',
+  base: 'outline-solid outline-zinc-600 dark:outline-zinc-400 outline-offset-2',
   variants: {
     isFocusVisible: {
       false: 'outline-0',

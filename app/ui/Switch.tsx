@@ -26,11 +26,11 @@ const track = tv({
 });
 
 const handle = tv({
-  base: "h-3 w-3 transform rounded-full bg-zinc-100 shadow outline outline-1 -outline-offset-1 outline-transparent transition duration-200 ease-in-out dark:bg-zinc-950",
+  base: "h-3 w-3 transform rounded-full bg-zinc-100 shadow-sm outline-solid outline-1 -outline-offset-1 outline-transparent transition duration-200 ease-in-out dark:bg-zinc-950",
   variants: {
     isSelected: {
       false: "translate-x-0",
-      true: "translate-x-[100%]"
+      true: "translate-x-full"
     },
     isDisabled: {
       true: ""

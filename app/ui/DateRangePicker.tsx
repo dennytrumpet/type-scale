@@ -40,12 +40,12 @@ export function DateRangePicker<T extends DateValue>({
         <DateInput slot="start" className="px-2 py-1.5 text-sm" />
         <span
           aria-hidden="true"
-          className="text-zinc-800 group-disabled:text-zinc-200 dark:text-zinc-200 group-disabled:dark:text-zinc-600"
+          className="text-zinc-800 group-disabled:text-zinc-200 dark:text-zinc-200 dark:group-disabled:text-zinc-600"
         >
           –
         </span>
         <DateInput slot="end" className="flex-1 px-2 py-1.5 text-sm" />
-        <Button variant="icon" className="mr-1 w-6 rounded outline-offset-0">
+        <Button variant="icon" className="mr-1 w-6 rounded-sm outline-offset-0">
           <CalendarIcon aria-hidden className="h-4 w-4" />
         </Button>
       </FieldGroup>
