@@ -162,14 +162,14 @@ export default function Home() {
   --text-difference: calc(var(--text-max) - var(--text-min));
   --screen-difference: calc(var(--screen-max) - var(--screen-min));
   --fluid-text-size: calc(
-    var(--text-min) * 1px + (100vw - var(--screen-min) * 1px) *
+    var(--text-min) / 16 * 1rem + (100vw - var(--screen-min) * 1px) *
       var(--text-difference) / var(--screen-difference)
   );
 
   --text-base: clamp(
-    calc(var(--text-min) * 1px),
+    calc(var(--text-min) / 16 * 1rem),
     var(--fluid-text-size),
-    calc(var(--text-max) * 1px)
+    calc(var(--text-max) / 16 * 1rem)
   );
   --text-lg: calc(var(--text-base) * var(--text-scale));
   --text-xl: calc(var(--text-lg) * var(--text-scale));
